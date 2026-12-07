@@ -112,3 +112,59 @@ for i in words:
         longest=i
 
 print(longest)        
+
+
+
+#Find the second most repeated character
+name="aabbccddd"
+set5={}
+for i in name:
+    if i in set5:
+        set5[i]=set5[i]+1
+    else:
+        set5[i]=1
+print(set5)            
+
+max_count=max(set5.values())
+second_count=0
+
+for i in set5.values():
+    if i<max_count and i>second_count:
+        second_count=i
+for key in set5:
+    set5[key]==second_count
+    result=key
+print(result, "is second most repeated",second_count)
+
+#Find the smallest word in a sentence
+sentence="Python is very easy"
+words=sentence.split()
+smallest=""
+for i in words:
+    if len(i)<len(smallest):
+        smallest=i
+
+print(smallest) 
+
+#Find the common characters between two strings
+s1="hello"
+s2="world"
+s3=""
+for i in s1:
+    if i in s2 and i not in s3:
+        s3=s3+i
+print(s3)  
+
+#Compress a string using character counts
+name="aaabbbcccdddd"
+s4={}
+result=""
+for i in name:
+    if i in s4:
+        s4[i]=s4[i]+1
+    else:
+        s4[i]=1    
+print(s4)
+for i in s4:
+    result=result+str(s4[i])+i
+print(result)       
