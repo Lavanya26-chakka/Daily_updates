@@ -1,3 +1,23 @@
+#string methods
+
+g1="India has Different Cultures."
+print(g1)
+print(len(g1))
+print(type(g1))
+print(g1[1:3])
+print(g1[::-1])
+print(g1[::2])
+print(len([1,2,3,4]))
+print(g1.upper())
+print(g1.lower())
+print(g1.capitalize())
+print(g1.casefold())
+x=g1.center(5,"!")
+print(x)
+y=g1.count('u')
+print(y)
+print(g1.count('a'))
+
 #. Find duplicate characters in a string.
 
 name="lavanya"
