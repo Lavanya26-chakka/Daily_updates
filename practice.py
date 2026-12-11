@@ -17,4 +17,18 @@ for key in s3:
     if s3[key]>1:
         print(key,":   this word is repeated more than one time", s3[key])
 
-#file.close()
+f1.close()
+
+
+
+#create a module for sub,add,mul,div module and build a menu trigger calculator and it should ask like mul,add,sub and div.
+
+def add(a,b):
+    return a+b
+def sub(a,b):
+    return a-b
+def mul(a,b):
+    return a*b
+def div(a,b):
+    return a/b
+                
